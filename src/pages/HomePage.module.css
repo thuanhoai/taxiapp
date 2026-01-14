@@ -1,0 +1,124 @@
+.hero {
+    position: relative;
+    height: 100vh;
+    background-image: url("https://images.unsplash.com/photo-1549924231-f129b911e442");
+    background-size: cover;
+    background-position: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right,
+            rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.4));
+}
+
+.heroContent {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.badge {
+    display: inline-block;
+    background: var(--yellow);
+    color: var(--black);
+    padding: 6px 16px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.title {
+    font-size: 48px;
+    font-weight: 800;
+    color: white;
+    line-height: 1.15;
+}
+
+.subtitle {
+    margin-top: 20px;
+    color: #e5e7eb;
+    font-size: 18px;
+    max-width: 520px;
+}
+
+.actions {
+    margin-top: 32px;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* TRUST */
+.trust {
+    margin-top: 32px;
+    display: flex;
+    gap: 24px;
+    color: #f3f4f6;
+    font-size: 14px;
+    flex-wrap: wrap;
+}
+
+/* FEATURES */
+.features {
+    padding: 100px 0;
+    background: #f9fafb;
+}
+
+.featureGrid {
+    display: grid;
+    gap: 32px;
+}
+
+.featureCard {
+    background: white;
+    padding: 40px 28px;
+    text-align: center;
+    border-radius: 16px;
+    transition: 0.3s;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.featureCard:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+    font-size: 36px;
+    margin-bottom: 16px;
+}
+
+/* CTA */
+.cta {
+    padding: 100px 0;
+    text-align: center;
+    background: linear-gradient(to right,
+            #111827,
+            #1f2937);
+    color: white;
+}
+
+.cta h2 {
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.cta p {
+    margin: 16px 0 32px;
+    color: #d1d5db;
+}
+
+/* RESPONSIVE */
+@media (min-width: 768px) {
+    .title {
+        font-size: 64px;
+    }
+
+    .featureGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

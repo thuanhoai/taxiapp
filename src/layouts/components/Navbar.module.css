@@ -1,0 +1,60 @@
+.topbar {
+    background: #111;
+    color: #ddd;
+    font-size: 14px;
+}
+
+.topbarContent {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+}
+
+.navbar {
+    background: var(--yellow);
+}
+
+.navbarContent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #111;
+}
+
+.menu {
+    display: flex;
+    gap: 24px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #111;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.mobileToggle {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .menu {
+        display: none;
+    }
+
+    .mobileToggle {
+        display: block;
+    }
+}
