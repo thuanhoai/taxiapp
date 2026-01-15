@@ -1,4 +1,7 @@
 import styles from "./HomePage.module.css"
+import FeaturedTours from "@/components/FeaturedTours/FeaturedTours"
+import BookingPage from "./BookingPage/BookingPage"
+import AboutSection from "@/components/home/AboutSection"
 
 export default function HomePage() {
     return (
@@ -66,6 +69,12 @@ export default function HomePage() {
                     </div>
                 </div>
             </section>
+            <BookingPage />
+
+            {/* FEATURED TOURS */}
+            <FeaturedTours />
+
+            <AboutSection />
 
             {/* CTA */}
             <section className={styles.cta}>

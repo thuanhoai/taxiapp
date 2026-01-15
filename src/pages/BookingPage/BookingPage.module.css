@@ -1,0 +1,84 @@
+.page {
+    min-height: 100vh;
+    background: #f9fafb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+.card {
+    background: white;
+    padding: 32px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 520px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.subtitle {
+    margin-top: 8px;
+    color: #6b7280;
+}
+
+.form {
+    margin-top: 24px;
+    display: grid;
+    gap: 16px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.field input,
+.field select {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.field p {
+    font-size: 13px;
+    color: #ef4444;
+}
+
+.row {
+    display: grid;
+    gap: 16px;
+}
+
+.price {
+    background: #fef3c7;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.submit {
+    margin-top: 16px;
+    width: 100%;
+    padding: 14px;
+    background: var(--yellow);
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.submit:hover {
+    opacity: 0.9;
+}
+
+@media (min-width: 640px) {
+    .row {
+        grid-template-columns: 1fr 1fr;
+    }
+}

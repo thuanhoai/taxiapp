@@ -1,0 +1,80 @@
+.page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #111827, #1f2937);
+    padding: 24px;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+}
+
+.logo {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.logo span {
+    color: var(--yellow);
+}
+
+.subtitle {
+    text-align: center;
+    color: #6b7280;
+    margin-bottom: 32px;
+}
+
+.field {
+    margin-bottom: 16px;
+}
+
+.field label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.field input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.error {
+    font-size: 13px;
+    color: #dc2626;
+    margin-top: 4px;
+}
+
+.submit {
+    margin-top: 20px;
+    width: 100%;
+    padding: 14px;
+    background: var(--yellow);
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.submit:hover {
+    opacity: 0.9;
+}
+
+.footer {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 14px;
+    color: #6b7280;
+}

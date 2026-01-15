@@ -1,7 +1,7 @@
 .hero {
     position: relative;
     height: 100vh;
-    background-image: url("https://images.unsplash.com/photo-1549924231-f129b911e442");
+    background-image: url("https://images.unsplash.com/photo-1493238792000-8113da705763");
     background-size: cover;
     background-position: center;
 }
@@ -64,7 +64,7 @@
 
 /* FEATURES */
 .features {
-    padding: 100px 0;
+    padding: 40px 0;
     background: #f9fafb;
 }
 

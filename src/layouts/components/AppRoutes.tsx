@@ -3,7 +3,7 @@ import { Routes, Route } from "react-router-dom"
 import MainLayout from "./MainLayout"
 
 import HomePage from "@/pages/HomePage"
-import BookingPage from "@/pages/BookingPage"
+import BookingPage from "@/pages/BookingPage/BookingPage"
 import TourPage from "../../pages/TourPage"
 import AboutPage from "../../pages/AboutPage"
 import ContactPage from "../../pages/ContactPage"
